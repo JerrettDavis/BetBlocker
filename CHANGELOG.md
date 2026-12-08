@@ -1,5 +1,15 @@
 # Changelog
 
+## [0.2.8](https://github.com/JerrettDavis/BetBlocker/compare/v0.2.7...v0.2.8) (2026-12-08)
+
+
+### Miscellaneous
+
+* **deps:** bump cross-spawn from 7.0.6 to 7.1.2 in /web ([#112](https://github.com/JerrettDavis/BetBlocker/issues/112)) ([b0b53f6](https://github.com/JerrettDavis/BetBlocker/commit/b0b53f692885299c3afe0805a48c11bdc8993d01))
+* **deps:** bump the npm-dependencies group across 2 directories with 11 updates ([#110](https://github.com/JerrettDavis/BetBlocker/issues/110)) ([c7b1a26](https://github.com/JerrettDavis/BetBlocker/commit/c7b1a26fbc38b63a4aa53da7d4d05fa5ec697a35))
+* **deps:** bump the npm-dependencies group across 2 directories with 5 updates ([#107](https://github.com/JerrettDavis/BetBlocker/issues/107)) ([29e7dbc](https://github.com/JerrettDavis/BetBlocker/commit/29e7dbc2f1c3af693145b9fee707a62c939d8e03))
+* **deps:** bump the npm-dependencies group across 2 directories with 9 updates ([#108](https://github.com/JerrettDavis/BetBlocker/issues/108)) ([bc42798](https://github.com/JerrettDavis/BetBlocker/commit/bc42798c11418aa0d6b2bacacf4ba4ab8c27e832))
+
 ## [0.2.7](https://github.com/JerrettDavis/BetBlocker/compare/v0.2.6...v0.2.7) (2026-11-17)
 
 
