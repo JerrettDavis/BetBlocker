@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.9](https://github.com/JerrettDavis/BetBlocker/compare/v0.2.8...v0.2.9) (2026-12-08)
+
+
+### Miscellaneous
+
+* **deps:** bump minimatch and typescript-eslint in /web ([#113](https://github.com/JerrettDavis/BetBlocker/issues/113)) ([3e84bde](https://github.com/JerrettDavis/BetBlocker/commit/3e84bdeca75569d056767d53554e9e3b87b859e6))
+
 ## [0.2.8](https://github.com/JerrettDavis/BetBlocker/compare/v0.2.7...v0.2.8) (2026-12-08)
 
 
