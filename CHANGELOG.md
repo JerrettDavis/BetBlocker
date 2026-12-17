@@ -1,5 +1,18 @@
 # Changelog
 
+## [0.2.10](https://github.com/JerrettDavis/BetBlocker/compare/v0.2.9...v0.2.10) (2026-12-16)
+
+
+### Bug Fixes
+
+* patch site SVG parser dependencies ([#118](https://github.com/JerrettDavis/BetBlocker/issues/118)) ([0136bb8](https://github.com/JerrettDavis/BetBlocker/commit/0136bb8dc0b470fcbf6445fc24613b7a3bad9f70))
+
+
+### Miscellaneous
+
+* **deps:** bump semver from 7.8.5 to 7.8.6 in /web ([#117](https://github.com/JerrettDavis/BetBlocker/issues/117)) ([e38fa5f](https://github.com/JerrettDavis/BetBlocker/commit/e38fa5f6ca9dbe767c768fe01f925b84fdb5515e))
+* **deps:** bump the npm-dependencies group across 2 directories with 10 updates ([#115](https://github.com/JerrettDavis/BetBlocker/issues/115)) ([5a29c30](https://github.com/JerrettDavis/BetBlocker/commit/5a29c30fc90af1c6f11bf43e63f0f7fed18f87cc))
+
 ## [0.2.9](https://github.com/JerrettDavis/BetBlocker/compare/v0.2.8...v0.2.9) (2026-12-08)
 
 
