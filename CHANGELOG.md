@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.11](https://github.com/JerrettDavis/BetBlocker/compare/v0.2.10...v0.2.11) (2026-12-21)
+
+
+### Miscellaneous
+
+* **deps:** bump the npm-dependencies group across 2 directories with 10 updates ([#119](https://github.com/JerrettDavis/BetBlocker/issues/119)) ([c8ab238](https://github.com/JerrettDavis/BetBlocker/commit/c8ab238d5d9eeb114aea3e6c467ca61edc9c4002))
+
 ## [0.2.10](https://github.com/JerrettDavis/BetBlocker/compare/v0.2.9...v0.2.10) (2026-12-16)
 
 
